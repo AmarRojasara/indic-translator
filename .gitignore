@@ -1,0 +1,51 @@
+# Node.js
+/frontend/node_modules/
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/pnpm-debug.log*
+/frontend/package-lock.json
+/frontend/yarn.lock
+/frontend/pnpm-lock.yaml
+
+# Vite build output
+/frontend/dist/
+
+# Python
+/backend/__pycache__/
+/backend/*.py[cod]
+/backend/*.pyo
+/backend/*.pyd
+/backend/*.pyc
+/backend/*.pym
+/backend/*.pdb
+/backend/*.egg-info/
+/backend/*.egg
+/backend/*.manifest
+/backend/*.spec
+/backend/.env
+/backend/.env.*
+/backend/venv/
+/backend/.venv/
+/backend/ENV/
+/backend/env/
+/backend/\.venv/
+
+# Flask
+/backend/instance/
+/backend/.webassets-cache
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated files
+build/
+dist/
+*.sqlite3
+*.db
